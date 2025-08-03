@@ -47,26 +47,28 @@
 ├── backend   # 백엔드 폴더
 │   ├── artform-core # 이미지, 리뷰, 모델 서버
 │   └── artform-user # 유저 서버
-├── ai   # AI 폴더 
-│   ├── apply # 추론 파일 
+├── ai   # AI 폴더
+│   ├── apply # 추론 파일
 │   ├── train # 학습 파일
 │   ├── .gitignore
 │   └── ...
 ├── nginx      # nginx 설정
-├── monitoring # 모니터링 설정 
+├── monitoring # 모니터링 설정
 └── README.md # 프로젝트 설명 파일
 
 ```
+
 ---
 
 ## 🗂️ 시스템 아키텍처
 
-![아키텍처_다이어그램](/uploads/47fe2c8f03bd7807b729d1ea3b5223bf/아키텍처_다이어그램.png)
+![아키텍처_다이어그램](/uploads/아키텍처_다이어그램.png)
 
 ---
+
 ## 🗂️ ERD 다이어그램
 
-![특화_프로젝트](/uploads/ba50ff261f8c53d46ae7adfb61ab57bb/특화_프로젝트.png)
+![특화_프로젝트](/uploads/특화_프로젝트.png)
 
 ---
 
@@ -78,56 +80,54 @@
 - 커밋 유형은 영어 소문자로 작성
 - 커밋 메시지는 한글로 작성
 
-| 커밋 유형 | 의미 |
-| --- | --- |
-| `feat:` | 새로운 기능 추가 |
-| `fix:` | 버그 수정 |
-| `docs:` | 문서 수정 |
-| `style:` | 코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우 |
-| `refactor:` | 코드 리팩토링 |
-| `test:` | 테스트 코드, 리팩토링 테스트 코드 추가 |
-| `chore:` | 패키지 매니저 수정, 그 외 기타 수정 (예: .gitignore) |
-| `design:` | CSS 등 사용자 UI 디자인 변경 |
-| `comment:` | 필요한 주석 추가 및 변경 |
-| `rename:` | 파일 또는 폴더 명 수정 또는 이동 |
-| `remove:` | 파일 삭제 |
-| `!BREAKING CHANGE` | 커다란 API 변경 |
-| `!HOTFIX` | 치명적인 버그 수정 |
-| `merge` | 브랜치 병합 |
+| 커밋 유형          | 의미                                                         |
+| ------------------ | ------------------------------------------------------------ |
+| `feat:`            | 새로운 기능 추가                                             |
+| `fix:`             | 버그 수정                                                    |
+| `docs:`            | 문서 수정                                                    |
+| `style:`           | 코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우 |
+| `refactor:`        | 코드 리팩토링                                                |
+| `test:`            | 테스트 코드, 리팩토링 테스트 코드 추가                       |
+| `chore:`           | 패키지 매니저 수정, 그 외 기타 수정 (예: .gitignore)         |
+| `design:`          | CSS 등 사용자 UI 디자인 변경                                 |
+| `comment:`         | 필요한 주석 추가 및 변경                                     |
+| `rename:`          | 파일 또는 폴더 명 수정 또는 이동                             |
+| `remove:`          | 파일 삭제                                                    |
+| `!BREAKING CHANGE` | 커다란 API 변경                                              |
+| `!HOTFIX`          | 치명적인 버그 수정                                           |
+| `merge`            | 브랜치 병합                                                  |
 
 ---
 
 ## Git Branch 전략
 
 - **master**
-    - 최종
-    - **user/develop**
-        - user/feat/[기능]
-        EX ) user/feat/login
-        - user/fix/[오류 수정]
-    - **core/develop**
-        - core/feat/[기능]
-        - EX ) core/feat/review
-        - core/fix/[오류 수정]
-    - **react/develop**
-        - react/feat/[기능]
-        - EX ) react/feat/login
-        - react/fix/[오류 수정]
-    - **ai/develop**
-        - ai/feat/[기능]
-        - EX ) ai/feat/lora
-        - ai/fix/[오류 수정]
-
-        
+  - 최종
+  - **user/develop**
+    - user/feat/[기능]
+      EX ) user/feat/login
+    - user/fix/[오류 수정]
+  - **core/develop**
+    - core/feat/[기능]
+    - EX ) core/feat/review
+    - core/fix/[오류 수정]
+  - **react/develop**
+    - react/feat/[기능]
+    - EX ) react/feat/login
+    - react/fix/[오류 수정]
+  - **ai/develop**
+    - ai/feat/[기능]
+    - EX ) ai/feat/lora
+    - ai/fix/[오류 수정]
 
 ---
 
 ## 서비스 대상자
 
 - **자신만의 예술 스타일을 만들고 싶은 사용자**
-    - AI가 사용자의 그림을 학습하여 개성 있는 화풍을 자동으로 적용해 줍니다.
+  - AI가 사용자의 그림을 학습하여 개성 있는 화풍을 자동으로 적용해 줍니다.
 - **창작 활동을 간편하게 즐기고 싶은 일반 사용자**
-    - 복잡한 편집 없이 원하는 이미지를 간편하게 변환할 수 있어, 누구나 예술적인 결과물을 만들 수 있습니다.
+  - 복잡한 편집 없이 원하는 이미지를 간편하게 변환할 수 있어, 누구나 예술적인 결과물을 만들 수 있습니다.
 
 **전문가가 아니어도 쉽게 사용할 수 있도록 직관적인 인터페이스와 AI 기반 자동화 기능을 제공**하여, 미술을 좋아하는 모든 사람이 부담 없이 창작을 즐길 수 있도록 도와줍니다.
 
@@ -171,30 +171,32 @@
 
 #### **Stable Diffusion 개요**
 
-![SD](/uploads/f2e6a900404b4d3b26819083e9178a97/SD.png)
+![SD](/uploads/SD.png)
 
 Stable Diffusion은 잠재 확산 모델(Latent Diffusion Model)을 기반으로 한 텍스트-이미지 생성 AI 모델입니다. 이 모델은 이미지를 점진적으로 노이즈에서 복원하는 과정을 통해 고품질 이미지를 생성합니다. 주요 특징은 다음과 같습니다:
+
 - 이미지를 픽셀 공간이 아닌 압축된 잠재 공간에서 처리하여 계산 효율성 향상
 - 텍스트 프롬프트를 기반으로 이미지 생성 가능
 - 오픈소스로 제공되어 다양한 맞춤형 응용 프로그램 개발 가능
 
 #### **LoRA(Low-Rank Adaptation) 기술**
 
-![Lora](/uploads/62c1eee6b449305678254ca1134aa87d/Lora.png)
+![Lora](/uploads/Lora.png)
 
 LoRA는 대규모 사전 훈련된 모델을 적은 양의 데이터로 효율적으로 파인튜닝하기 위한 기술입니다:
+
 - 전체 모델 가중치를 업데이트하는 대신 저차원 행렬을 통해 모델을 적응시킴
 - 훈련 가능한 매개변수 수를 대폭 줄여 메모리 효율성 향상 및 빠른 학습 속도 제공
 - 원본 모델의 가중치는 변경하지 않고 별도의 어댑터로 작동하여 모델 배포 용이
 
 #### **이미지 증강 기법**
+
 사용자로부터 받은 10장의 이미지는 AI 학습에 충분한 데이터가 아닐 수 있습니다. 따라서 다음과 같은 데이터 증강(Data Augmentation) 기법을 활용하여 10장의 원본 이미지를 20장으로 확장합니다.
 이러한 증강 기법을 통해 원본 이미지의 특성은 유지하면서 다양한 변형을 생성하여 AI 모델이 화풍의 본질적인 특징을 더 잘 학습할 수 있도록 합니다. 이는 소량의 사용자 데이터로도 높은 품질의 화풍 모델을 학습할 수 있게 해주는 핵심 기술입니다.
 
 **아트퐁에서 LoRA 선택 이유**:
 
-![preview](/uploads/3ac2590c793c923bcb9f60124b3fcde9/preview.webp)
-
+![preview](/uploads/preview.webp)
 
 ## **주요 기술 스택**
 
